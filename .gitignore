@@ -1,0 +1,44 @@
+.gitignore — ES3 TI3042
+
+--- Android Studio / Gradle ---
+
+*.iml
+.gradle/
+.idea/
+local.properties
+/captures/
+/.externalNativeBuild/
+.cxx/
+build/
+app/build/
+
+--- Compilados e instalables ---
+
+*.apk
+*.aab
+*.ap_
+*.dex
+
+--- Claves y credenciales ---
+
+*.jks
+*.keystore
+secrets.h
+secrets.properties
+.env
+google-services.json
+
+--- Arduino / PlatformIO ---
+
+.pio/
+.vscode/
+*.elf
+*.bin
+*.hex
+*.tmp
+*.bak
+
+--- Sistema operativo ---
+
+.DS_Store
+Thumbs.db
